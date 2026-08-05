@@ -1,0 +1,156 @@
+{
+  "info": {
+    "_postman_id": "a58586df-c815-4684-840e-fd6a319ecb09",
+    "name": "Elitec 2026 Servicio REST T2",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "56777160",
+    "_collection_link": "https://go.postman.co/collection/56777160-a58586df-c815-4684-840e-fd6a319ecb09?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Listar Todo",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "localhost:8090/rest/concurso/listaTodos",
+          "host": [
+            "localhost"
+          ],
+          "port": "8090",
+          "path": [
+            "rest",
+            "concurso",
+            "listaTodos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Lista por Nombre",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "localhost:8090/rest/concurso/listaPorNombre/sede norte",
+          "host": [
+            "localhost"
+          ],
+          "port": "8090",
+          "path": [
+            "rest",
+            "concurso",
+            "listaPorNombre",
+            "sede norte"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Lista por  Estado",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "localhost:8090/rest/concurso/listaPorEstado/Activo",
+          "host": [
+            "localhost"
+          ],
+          "port": "8090",
+          "path": [
+            "rest",
+            "concurso",
+            "listaPorEstado",
+            "Activo"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Inserta Concurso",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n        \"estado\": \"Activo\",\r\n        \"fechaFin\": \"2018-10-10\",\r\n        \"fechaInicio\": \"2019-10-10\",\r\n        \"idConcurso\": 5,\r\n        \"nombre\": \"Concurso Lima\"\r\n    }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:8090/rest/concurso/insertaConcurso",
+          "host": [
+            "localhost"
+          ],
+          "port": "8090",
+          "path": [
+            "rest",
+            "concurso",
+            "insertaConcurso"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Actualiza Concurso",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n        \"estado\": \"Activo\",\r\n        \"fechaFin\": \"2017-10-10\",\r\n        \"fechaInicio\": \"2017-10-10\",\r\n        \"idConcurso\": 2,\r\n        \"nombre\": \"Concurso 208\"\r\n    }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:8090/rest/concurso/actualizaConcurso",
+          "host": [
+            "localhost"
+          ],
+          "port": "8090",
+          "path": [
+            "rest",
+            "concurso",
+            "actualizaConcurso"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Elimina Concurso",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n        \"estado\": \"Activo\",\r\n        \"fechaFin\": \"2017-10-10\",\r\n        \"fechaInicio\": \"2017-10-10\",\r\n        \"idConcurso\": 2,\r\n        \"nombre\": \"Concurso 208\"\r\n    }"
+        },
+        "url": {
+          "raw": "localhost:8090/rest/concurso/eliminaConcurso/1",
+          "host": [
+            "localhost"
+          ],
+          "port": "8090",
+          "path": [
+            "rest",
+            "concurso",
+            "eliminaConcurso",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
